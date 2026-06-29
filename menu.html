@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Menu | Brew Haven Cafe</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/menu.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-mug-hot"></i>
+<span>Brew Haven</span>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="menu.html" class="active">Menu</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="reservation.html">Reservation</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn">
+<i class="fa-solid fa-bars"></i>
+</div>
+
+<button class="nav-cart-toggle" type="button" aria-label="View cart">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span>0</span>
+</button>
+
+</nav>
+
+</header>
+
+<!-- Banner -->
+
+<section class="menu-banner">
+
+<h1>Our Menu</h1>
+
+<p>Freshly Prepared • Premium Ingredients • Great Taste</p>
+
+</section>
+
+<!-- Search -->
+
+<section class="search-box">
+
+<input type="text"
+id="searchInput"
+placeholder="Search food...">
+
+</section>
+
+<!-- Categories -->
+
+<section class="categories">
+
+<button class="filter active" data-filter="all">All</button>
+
+<button class="filter" data-filter="coffee">Coffee</button>
+
+<button class="filter" data-filter="pizza">Pizza</button>
+
+<button class="filter" data-filter="burger">Burger</button>
+
+<button class="filter" data-filter="dessert">Dessert</button>
+
+</section>
+
+<!-- Menu Cards -->
+
+<section class="menu-grid">
+
+<div class="menu-card coffee">
+
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80">
+
+<h3>Cappuccino</h3>
+
+<p>Fresh espresso with steamed milk.</p>
+
+<h4>₹180</h4>
+
+<div class="rating">
+★★★★★
+</div>
+
+<div class="card-actions">
+<button class="like-btn" data-name="Cappuccino" aria-label="Like Cappuccino"><i class="fa-regular fa-heart"></i></button>
+<button class="add-to-cart-btn" data-name="Cappuccino" data-price="180">Add to Cart</button>
+</div>
+
+</div>
+
+<div class="menu-card coffee">
+
+<img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=80">
+
+<h3>Cold Coffee</h3>
+
+<p>Refreshing chilled coffee.</p>
+
+<h4>₹150</h4>
+
+<div class="rating">
+★★★★★
+</div>
+
+<div class="card-actions">
+<button class="like-btn" data-name="Cold Coffee" aria-label="Like Cold Coffee"><i class="fa-regular fa-heart"></i></button>
+<button class="add-to-cart-btn" data-name="Cold Coffee" data-price="150">Add to Cart</button>
+</div>
+
+</div>
+
+<div class="menu-card pizza">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80">
+
+<h3>Cheese Pizza</h3>
+
+<p>Loaded with mozzarella cheese.</p>
+
+<h4>₹299</h4>
+
+<div class="rating">
+★★★★☆
+</div>
+
+<div class="card-actions">
+<button class="like-btn" data-name="Cheese Pizza" aria-label="Like Cheese Pizza"><i class="fa-regular fa-heart"></i></button>
+<button class="add-to-cart-btn" data-name="Cheese Pizza" data-price="299">Add to Cart</button>
+</div>
+
+</div>
+
+<div class="menu-card burger">
+
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80">
+
+<h3>Chicken Burger</h3>
+
+<p>Grilled chicken with cheese.</p>
+
+<h4>₹220</h4>
+
+<div class="rating">
+★★★★★
+</div>
+
+<div class="card-actions">
+<button class="like-btn" data-name="Chicken Burger" aria-label="Like Chicken Burger"><i class="fa-regular fa-heart"></i></button>
+<button class="add-to-cart-btn" data-name="Chicken Burger" data-price="220">Add to Cart</button>
+</div>
+
+</div>
+
+<div class="menu-card dessert">
+
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80">
+
+<h3>Chocolate Cake</h3>
+
+<p>Rich chocolate layered cake.</p>
+
+<h4>₹160</h4>
+
+<div class="rating">
+★★★★★
+</div>
+
+<div class="card-actions">
+<button class="like-btn" data-name="Chocolate Cake" aria-label="Like Chocolate Cake"><i class="fa-regular fa-heart"></i></button>
+<button class="add-to-cart-btn" data-name="Chocolate Cake" data-price="160">Add to Cart</button>
+</div>
+
+</div>
+
+<div class="menu-card dessert">
+
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80">
+
+<h3>Brownie</h3>
+
+<p>Hot brownie with chocolate syrup.</p>
+
+<h4>₹140</h4>
+
+<div class="rating">
+★★★★☆
+</div>
+
+<div class="card-actions">
+<button class="like-btn" data-name="Brownie" aria-label="Like Brownie"><i class="fa-regular fa-heart"></i></button>
+<button class="add-to-cart-btn" data-name="Brownie" data-price="140">Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<div class="cart-overlay"></div>
+
+<div class="cart-panel">
+    <div class="cart-header">
+        <h3>Your Order</h3>
+        <button class="cart-close-btn" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items"></div>
+    <div class="cart-summary">
+        <div class="cart-total">Total: ₹<span>0</span></div>
+        <button class="checkout-btn" type="button">Checkout</button>
+    </div>
+</div>
+
+<div class="toast"></div>
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+
+<h3>Brew Haven</h3>
+
+<p>Serving Happiness One Cup At A Time.</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="gallery.html">Gallery</a>
+
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>+91 9876543210</p>
+
+<p>brewhaven@gmail.com</p>
+
+<p>Visakhapatnam</p>
+
+</div>
+
+<div>
+
+<h3>Follow Us</h3>
+
+<i class="fab fa-facebook"></i>
+
+<i class="fab fa-instagram"></i>
+
+<i class="fab fa-youtube"></i>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 Brew Haven Cafe
+
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/menu.js"></script>
+
+</body>
+
+</html>

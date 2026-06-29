@@ -1,0 +1,111 @@
+.reservation-banner{
+
+margin-top:90px;
+background:#6F4E37;
+color:white;
+padding:80px;
+text-align:center;
+
+}
+
+.reservation-banner h1{
+
+font-size:55px;
+font-family:'Playfair Display',serif;
+margin-bottom:15px;
+
+}
+
+.reservation-section{
+
+width:90%;
+margin:70px auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+
+}
+
+.reservation-image img{
+
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.reservation-form{
+
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.reservation-form h2{
+
+text-align:center;
+margin-bottom:30px;
+color:#6F4E37;
+
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea{
+
+width:100%;
+padding:15px;
+margin-bottom:18px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+outline:none;
+
+}
+
+.reservation-form input:focus,
+.reservation-form select:focus,
+.reservation-form textarea:focus{
+
+border-color:#D4A017;
+
+}
+
+.reservation-form button{
+
+width:100%;
+padding:15px;
+border:none;
+background:#6F4E37;
+color:white;
+font-size:17px;
+border-radius:30px;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.reservation-form button:hover{
+
+background:#D4A017;
+
+}
+
+@media(max-width:768px){
+
+.reservation-section{
+
+grid-template-columns:1fr;
+
+}
+
+.reservation-banner h1{
+
+font-size:40px;
+
+}
+
+}

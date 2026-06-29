@@ -1,0 +1,101 @@
+.gallery-banner{
+
+margin-top:90px;
+background:#6F4E37;
+color:white;
+padding:80px;
+text-align:center;
+
+}
+
+.gallery-banner h1{
+
+font-size:55px;
+font-family:'Playfair Display',serif;
+margin-bottom:15px;
+
+}
+
+.gallery-grid{
+
+width:90%;
+margin:60px auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+
+}
+
+.image{
+
+overflow:hidden;
+border-radius:20px;
+cursor:pointer;
+box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+}
+
+.image img{
+
+width:100%;
+height:280px;
+object-fit:cover;
+transition:.5s;
+
+}
+
+.image:hover img{
+
+transform:scale(1.12);
+
+}
+
+#lightbox{
+
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.92);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:5000;
+
+}
+
+#lightbox img{
+
+width:80%;
+max-width:900px;
+border-radius:15px;
+
+}
+
+#close{
+
+position:absolute;
+right:40px;
+top:25px;
+font-size:45px;
+color:white;
+cursor:pointer;
+
+}
+
+@media(max-width:768px){
+
+.gallery-banner h1{
+
+font-size:40px;
+
+}
+
+#lightbox img{
+
+width:95%;
+
+}
+
+}

@@ -1,0 +1,162 @@
+.about-hero{
+height:60vh;
+background:url("../images/bg.jpg") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+margin-top:80px;
+}
+
+.overlay{
+background:rgba(0,0,0,.55);
+width:100%;
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.overlay h1{
+font-size:60px;
+font-family:'Playfair Display',serif;
+margin-bottom:20px;
+}
+
+.overlay p{
+font-size:22px;
+}
+
+.story{
+width:90%;
+margin:80px auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.story img{
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.story-content h2{
+font-size:42px;
+color:#6F4E37;
+margin-bottom:20px;
+}
+
+.story-content p{
+margin-bottom:20px;
+line-height:1.8;
+color:#555;
+}
+
+.mission{
+width:90%;
+margin:80px auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.box{
+background:white;
+padding:35px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+}
+
+.box i{
+font-size:45px;
+color:#D4A017;
+margin-bottom:20px;
+}
+
+.stats{
+background:#6F4E37;
+color:white;
+padding:80px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+text-align:center;
+}
+
+.stat h2{
+font-size:50px;
+margin-bottom:15px;
+}
+
+.team{
+width:90%;
+margin:90px auto;
+text-align:center;
+}
+
+.team h2{
+font-size:42px;
+color:#6F4E37;
+margin-bottom:40px;
+}
+
+.team-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.member{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.member:hover{
+transform:translateY(-10px);
+}
+
+.member img{
+width:150px;
+height:150px;
+border-radius:50%;
+margin:auto;
+object-fit:cover;
+margin-bottom:20px;
+}
+
+@media(max-width:768px){
+
+.story{
+grid-template-columns:1fr;
+}
+
+.mission{
+grid-template-columns:1fr;
+}
+
+.stats{
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+padding:50px 20px;
+}
+
+.team-container{
+grid-template-columns:1fr;
+}
+
+.overlay h1{
+font-size:40px;
+}
+
+}
